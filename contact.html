@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+ <title>🌿 GreenNesh Bites</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script defer src="script.js"></script>
+  <link rel="preconnect" href="https://fonts.google.com/"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <header>
+    <script src="toggle.js"></script>
+ <a href="welcome-page.html" class="logo">GreenNesh Bites</a>
+
+  <nav id="navbar">
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <button class="menu-toggle" id="menu-toggle">
+    <i class="fas fa-bars"></i>
+  </button>
+</header>
+
+
+
+ <section id="contact" class="contact-section">
+  <div class="contact-container">
+
+    <form id="contact-form" class="glass-card" data-aos="fade-up">
+      <h2>Contact Us</h2>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+
+
+    <div class="contact-info glass-card" data-aos="fade-left">
+      <p><i class="fas fa-envelope"></i> Email: <a href="mailto:dimatulacneshley19@gmail.com">dimatulacneshley19@gmail.com</a></p>
+      <p><i class="fas fa-phone-alt"></i> Phone: <a href="tel:+639703574920">0970 357 4920</a></p>
+      <p><i class="fas fa-map-marker-alt"></i> Location: San Aquilino, Roxas, Oriental Mindoro</p>
+
+   
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps?q=San+Aquilino,+Roxas,+Oriental+Mindoro&output=embed"
+          frameborder="0"
+          allowfullscreen
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+
+ <footer>
+  <p>&copy; 2025 GreenNesh Bites. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
